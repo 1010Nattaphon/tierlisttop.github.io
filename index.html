@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IN THE TOP LANE — Wild Rift Tier List</title>
+<style>
+ :root{--bg:#17191b;--panel:#202326;--panel2:#292d30;--line:#414548;--text:#ece9df;--muted:#a7a69f;--gold:#c4a96a;--accent:#9aa7a0}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#202326 0%,#151719 60%,#1d2021 100%);color:var(--text);font-family:Inter,"Noto Sans Thai",system-ui,sans-serif;min-height:100vh}
+header{padding:22px 20px 20px;background:#111314;border-bottom:1px solid #454644;box-shadow:0 8px 28px #0005}
+.brand{max-width:1080px;margin:auto;display:flex;align-items:center;gap:17px;min-height:90px;border-bottom:3px solid #b8ad82;padding:0 4px 14px}
+.brand-mark{width:82px;height:82px;flex:none;object-fit:contain}
+.brand-copy{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;text-transform:uppercase;font-weight:1000;line-height:.9;letter-spacing:-1px}
+.brand-in{font-size:clamp(17px,2.5vw,25px);color:#d4bd79;letter-spacing:1px}.brand-the{font-size:clamp(18px,2.8vw,29px);color:#e4d7a8}.brand-top{font-size:clamp(42px,7vw,68px);color:#c94137;text-shadow:3px 3px 0 #5b211e,0 5px 16px #0008}.brand-lane{font-size:clamp(19px,3vw,31px);color:#d4bd79;letter-spacing:0}
+.subtitle{max-width:1080px;margin:12px auto 0;color:#a9aaa3;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+main{max-width:1240px;margin:24px auto;padding:0 16px 50px}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 265px;gap:14px;align-items:start}.legend-panel{background:#202426;border:1px solid #565950;border-radius:8px;padding:15px;color:#e7e3d7}.legend-head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #4b504a;padding-bottom:10px}.legend-head h2{font-size:13px;letter-spacing:1.5px;margin:0;color:#d1bd85}.legend-head span{font-size:11px;color:#a7a69f}.legend-list{display:grid;gap:9px;padding:12px 0}.legend-item{display:grid;grid-template-columns:22px 1fr 24px;align-items:center;gap:9px;font-size:12px;color:#e5e1d6;min-width:0}.legend-dot{width:17px;height:17px;border-radius:50%;background:var(--dot);border:2px solid #ffffff55;box-shadow:0 0 0 1px #0005}.legend-desc{overflow-wrap:anywhere}.legend-remove{padding:2px 5px;font-size:12px;line-height:1.2;border-radius:5px;color:#bcb8ad;background:#303533;border-color:#555950}.legend-add{border-top:1px solid #4b504a;padding-top:12px}.legend-add>label{display:block;font-size:11px;color:#bcb8ad;margin-bottom:7px}.legend-inputs{display:flex;gap:7px;margin-bottom:8px}.legend-inputs input[type=color]{width:36px;height:36px;padding:2px;border:1px solid #555950;border-radius:6px;background:#303533}.legend-inputs input[type=text]{min-width:0;width:100%;background:#171b1c;border:1px solid #555950;border-radius:6px;color:#eee9dc;padding:7px;font-size:11px}.legend-add button{width:100%;padding:8px}.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:15px}
+button,.filelabel{border:1px solid #555950;background:#2a2e2d;color:#e9e7dd;padding:10px 14px;border-radius:7px;font-weight:700;font-size:13px;cursor:pointer;transition:.15s}
+button:hover,.filelabel:hover{border-color:#c4b47e;transform:translateY(-1px)}button.primary{background:#b8a575;color:#171817;border:1px solid #cbbd91}button.danger{background:#382b29;border-color:#74504a}.hint{color:var(--muted);font-size:12px;margin-left:auto}
+input[type=file]{display:none}
+.board{border:1px solid #565950;border-radius:8px;overflow:hidden;background:#202322;box-shadow:0 18px 55px #0005;padding:7px}
+.tier{display:grid;grid-template-columns:104px 1fr;min-height:112px;border-bottom:5px solid #202322;background:#e6e4dc}.tier:last-child{border-bottom:0}
+.tier-label{display:flex;align-items:center;justify-content:center;position:relative;background:#e6e4dc;color:var(--tier-color);font-size:53px;font-weight:1000;letter-spacing:-3px;text-shadow:2px 2px 0 #fff, -1px -1px 0 #343735, 1px -1px 0 #343735,-1px 1px 0 #343735,1px 1px 0 #343735}
+.tier-label:before{content:"";position:absolute;left:0;top:0;bottom:0;width:13px;background:var(--tier-color)}
+.tier[data-tier="S+"]{--tier-color:#bd5b54}.tier[data-tier="S"]{--tier-color:#cf8751}.tier[data-tier="A"]{--tier-color:#b39a4c}.tier[data-tier="B"]{--tier-color:#78a66d}.tier[data-tier="C"]{--tier-color:#5caeb0}.tier[data-tier="F"]{--tier-color:#9279a9}
+.dropzone{display:flex;align-content:flex-start;align-items:center;gap:12px;flex-wrap:wrap;padding:12px;min-height:112px;background:#f0eee7;transition:background .15s}.dropzone.over{background:#d8ded8}
+.champ{width:76px;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:grab;position:relative;touch-action:pan-y}.champ.dragging{opacity:.35}.portrait{width:66px;height:66px;border-radius:50%;overflow:hidden;border:3px solid var(--frame,#b7a36b);background:#c7c5bc;box-shadow:0 2px 8px #24242435;position:relative}.portrait img{width:100%;height:100%;object-fit:cover;object-position:var(--x,50%) var(--y,28%);transform:scale(var(--zoom,1.15));pointer-events:none}.champ-name{font-size:10px;color:#343735;text-align:center;max-width:76px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}.edit-dot{position:absolute;right:1px;top:0;background:#b8a575;color:#171817;width:20px;height:20px;border-radius:50%;font-size:12px;display:grid;place-items:center;border:2px solid #f0eee7;z-index:2}
+.pool-wrap{margin-top:22px;border:1px solid var(--line);border-radius:9px;background:#202426;padding:16px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.section-head h2{font-size:16px;margin:0;color:#e7e3d7}.section-head span{font-size:12px;color:var(--muted)}.pool{display:flex;flex-wrap:wrap;gap:12px;min-height:105px;padding-top:16px}.pool.empty{border:1px dashed #555d59;border-radius:8px;margin-top:14px;display:grid;place-items:center;color:#a2a79f;font-size:13px;padding:25px}
+.note{font-size:12px;color:var(--muted);line-height:1.7;margin-top:12px}
+.modal-backdrop{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal-backdrop.show{display:flex}.modal{width:min(390px,100%);background:#252a2b;border:1px solid #5a625a;border-radius:10px;padding:20px;box-shadow:0 20px 70px #0009}.modal h3{margin:0 0 14px;color:#eee9dc}.preview-row{display:flex;align-items:center;gap:16px;margin-bottom:15px}.preview{width:104px;height:104px;border-radius:50%;overflow:hidden;border:4px solid var(--frame);flex:none}.preview img{width:100%;height:100%;object-fit:cover;object-position:var(--x) var(--y);transform:scale(var(--zoom))}.field{margin:13px 0}.field label{display:flex;justify-content:space-between;font-size:12px;color:#d3d0c5;margin-bottom:7px}.field input[type=color]{width:100%;height:36px;border:0;background:none}.field input[type=range]{width:100%;accent-color:#b8a575}.modal-actions{display:flex;justify-content:space-between;gap:8px;margin-top:18px}.modal-actions button{flex:1}
+@media(max-width:560px){.brand{gap:11px;min-height:72px}.brand-mark{width:58px;height:58px}.brand-copy{gap:6px}.tier{grid-template-columns:70px 1fr;min-height:96px}.tier-label{font-size:43px}.dropzone{gap:8px;padding:9px;min-height:96px}.champ{width:61px}.portrait{width:56px;height:56px}.champ-name{max-width:61px;font-size:9px}.hint{width:100%;margin-left:0}}
+@media(max-width:850px){.workspace{grid-template-columns:1fr}.legend-panel{display:grid;grid-template-columns:1fr 1fr;gap:10px}.legend-head{grid-column:1/-1}.legend-list{align-content:start}.legend-add{border-top:0;border-left:1px solid #4b504a;padding:0 0 0 12px}}@media(max-width:560px){.legend-panel{display:block}.legend-add{border-left:0;border-top:1px solid #4b504a;padding:12px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img class="brand-mark" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIgAAACICAYAAAA8uqNSAAACDUlEQVR4Ae3SxZVWQRhF0WrLhXxwDYExQ9zd3aX/7hx4U7KCb4a9ixZW7LPWnZfspg+TJEmSJEmSJEmSJEnSm42Db//YbLO2BsjcbKO22mYCxNZrK20mQOxlwgGIPU84ALGnCQcg9jDhAMQe1JbbTIDYvdpSmwkQu5NwAGK3Eg5A7EbCAYhd6Ynj0J4t2wAZZ5c649hemwAZYxda1RsHIGPsXGccO2oTIGPsTGccO2sTIGPsVGccu2oTIGPs+O/AAci/uSOdcexOOIYE0vQ9OPZkHICE4AAEjr0ZBSAhOACBY3/GAEgIDkDgOPD9OACBAxB9PwpAAAFEgAACCCCAAAIIIIAAAggggAACCCCAACJA8n7/A/cdIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIID8tgABBBBAAAEEEEAAAQQQQAABBBBAAAEEEEAAAQQQQAABBBBAAAEEEED+jwABBBBAAAEEEEAAAQQQQAABBBBAjiIBSNpxHABJO4kCIGlnMEgBch6BFCAXm0KAXGoKAXKlttRmEiDX4UgBchOOFCC34UgBch+OFCAPeuKoC2+rva5N9u8DeVhbhmNugDyqrXTGMdkYQJ7BkQbICzjSAHkFRxogG3CkAbJZW4UjDZA1OADJwQEIHID8SRzbfSQgcAACByBwAAIHIOMmSZIkSZIkSZIkSZKkd8dKK/Dyg9OUAAAAAElFTkSuQmCC" alt="Top Lane emblem"><div class="brand-copy"><span class="brand-in">IN</span><span class="brand-the">THE</span><span class="brand-top">TOP</span><span class="brand-lane">LANE</span></div></div><div class="subtitle">WILD RIFT CHAMPION RANKING · จัดอันดับแชมเปี้ยนในแบบของคุณ</div></header>
+<main>
+ <div class="toolbar">
+  <button id="saveBtn">บันทึก</button><button id="exportBtn" class="primary">ดาวน์โหลด Tier List</button><button id="resetBtn" class="danger">ล้างทั้งหมด</button>
+  <span class="hint">ลากรูปไปวางในระดับที่ต้องการ • กด ✎ เพื่อปรับแต่ง</span>
+ </div>
+ <div class="workspace"><section class="board" id="board">
+  <div class="tier" data-tier="S+"><div class="tier-label">S+</div><div class="dropzone" data-tier="S+"></div></div>
+  <div class="tier" data-tier="S"><div class="tier-label">S</div><div class="dropzone" data-tier="S"></div></div>
+  <div class="tier" data-tier="A"><div class="tier-label">A</div><div class="dropzone" data-tier="A"></div></div>
+  <div class="tier" data-tier="B"><div class="tier-label">B</div><div class="dropzone" data-tier="B"></div></div>
+  <div class="tier" data-tier="C"><div class="tier-label">C</div><div class="dropzone" data-tier="C"></div></div>
+  <div class="tier" data-tier="F"><div class="tier-label">F</div><div class="dropzone" data-tier="F"></div></div>
+ </section><aside class="legend-panel"><div class="legend-head"><h2>COLOR GUIDE</h2><span>คำอธิบายสี</span></div><div id="legendList" class="legend-list"></div><div class="legend-add"><label>เพิ่มสัญลักษณ์สี</label><div class="legend-inputs"><input type="color" id="legendColor" value="#b7a36b"><input id="legendText" maxlength="70" placeholder="เขียนความหมายของสีนี้..."></div><button id="addLegend" class="primary">＋ เพิ่มคำอธิบาย</button></div></aside></div>
+ <section class="pool-wrap"><div class="section-head"><h2>คลังแชมเปี้ยน</h2><span id="count">0 ตัวละคร</span></div><div class="pool empty" id="pool">ลากรูปแชมเปี้ยนจากบริเวณนี้ไปยัง Tier ด้านบน</div><div class="note">รูปแชมเปี้ยนโหลดจากเว็บไซต์โดยตรง • รูปจะถูกครอปเป็นวงกลมโดยอัตโนมัติ • ผลการจัดอันดับบันทึกอยู่ในเบราว์เซอร์เครื่องนี้</div></section>
+</main>
+<div class="modal-backdrop" id="editor"><div class="modal">
+ <h3>ปรับแต่งแชมเปี้ยน</h3><div class="preview-row"><div class="preview" id="preview"><img id="previewImg"></div><div><b id="editName">Champion</b><div class="note">ลากรูปขึ้นหรือลงเพื่อจัดตำแหน่งใบหน้าได้</div></div></div>
+ <div class="field"><label>สีกรอบรูป</label><input type="color" id="frameColor" value="#d7b56d"></div>
+ <div class="field"><label>ซูมภาพ <span id="zoomVal">1.15×</span></label><input type="range" id="zoom" min="1" max="2.5" step=".05" value="1.15"></div>
+ <div class="field"><label>ตำแหน่งแนวตั้ง <span id="yVal">28%</span></label><input type="range" id="posY" min="0" max="100" value="28"></div>
+ <div class="modal-actions"><button id="deleteBtn" class="danger">ลบรูป</button><button id="closeBtn">ยกเลิก</button><button id="applyBtn" class="primary">บันทึก</button></div>
+</div></div>
+<script>
+const tiers=['S+','S','A','B','C','F'];let champs=[],legends=[],editingId=null,dragId=null;
+const $=s=>document.querySelector(s), pool=$('#pool');
+function uid(){return 'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
+function updateCount(){$('#count').textContent=champs.length+' ตัวละคร';pool.classList.toggle('empty',!champs.some(c=>!c.tier));}
+function render(){
+ document.querySelectorAll('.dropzone').forEach(z=>z.innerHTML='');pool.innerHTML='';
+ champs.forEach(c=>{
+  const el=document.createElement('div');el.className='champ';el.draggable=true;el.dataset.id=c.id;
+  el.innerHTML=`<div class="edit-dot" title="ปรับแต่ง">✎</div><div class="portrait"><img alt=""></div><div class="champ-name"></div>`;
+  const img=el.querySelector('img');img.src=c.src;img.style.setProperty('--x','50%');img.style.setProperty('--y',c.y+'%');img.style.setProperty('--zoom',c.zoom);
+  el.querySelector('.portrait').style.setProperty('--frame',c.color);el.querySelector('.champ-name').textContent=c.name;
+  el.addEventListener('dragstart',e=>{dragId=c.id;el.classList.add('dragging');e.dataTransfer.setData('text/plain',c.id);e.dataTransfer.effectAllowed='move'});
+  el.addEventListener('dragend',()=>{dragId=null;el.classList.remove('dragging')});
+  el.querySelector('.edit-dot').addEventListener('click',e=>{e.stopPropagation();openEditor(c.id)});
+  (c.tier?document.querySelector(`.dropzone[data-tier="${c.tier}"]`):pool).appendChild(el);
+ });
+ updateCount();
+}
+document.querySelectorAll('.dropzone').forEach(z=>{
+ z.addEventListener('dragover',e=>{e.preventDefault();z.classList.add('over')});
+ z.addEventListener('dragleave',()=>z.classList.remove('over'));
+ z.addEventListener('drop',e=>{e.preventDefault();z.classList.remove('over');const id=e.dataTransfer.getData('text/plain')||dragId;const c=champs.find(x=>x.id===id);if(c){c.tier=z.dataset.tier;render();}});
+});
+pool.addEventListener('dragover',e=>{e.preventDefault();pool.classList.add('over')});
+pool.addEventListener('dragleave',()=>pool.classList.remove('over'));
+pool.addEventListener('drop',e=>{e.preventDefault();pool.classList.remove('over');const id=e.dataTransfer.getData('text/plain')||dragId;const c=champs.find(x=>x.id===id);if(c){c.tier=null;render();}});
+function openEditor(id){editingId=id;const c=champs.find(x=>x.id===id);$('#editName').textContent=c.name;$('#previewImg').src=c.src;$('#frameColor').value=c.color;$('#zoom').value=c.zoom;$('#posY').value=c.y;syncPreview();$('#editor').classList.add('show')}
+function syncPreview(){const color=$('#frameColor').value,zoom=$('#zoom').value,y=$('#posY').value;$('#preview').style.setProperty('--frame',color);$('#previewImg').style.setProperty('--zoom',zoom);$('#previewImg').style.setProperty('--y','50% '+y+'%');$('#zoomVal').textContent=Number(zoom).toFixed(2)+'×';$('#yVal').textContent=y+'%'}
+['frameColor','zoom','posY'].forEach(id=>$('#'+id).addEventListener('input',syncPreview));
+let previewDrag=null;
+$('#preview').addEventListener('pointerdown',e=>{previewDrag={y:e.clientY,start:Number($('#posY').value)};$('#preview').setPointerCapture(e.pointerId);e.preventDefault()});
+$('#preview').addEventListener('pointermove',e=>{if(!previewDrag)return;const delta=(e.clientY-previewDrag.y)/$('#preview').clientHeight*100;$('#posY').value=Math.max(0,Math.min(100,previewDrag.start+delta));syncPreview()});
+['pointerup','pointercancel','lostpointercapture'].forEach(ev=>$('#preview').addEventListener(ev,()=>previewDrag=null));
+$('#closeBtn').onclick=()=>$('#editor').classList.remove('show');
+$('#applyBtn').onclick=()=>{const c=champs.find(x=>x.id===editingId);if(c){c.color=$('#frameColor').value;c.zoom=Number($('#zoom').value);c.y=Number($('#posY').value)}$('#editor').classList.remove('show');render();persist(false)};
+$('#deleteBtn').onclick=()=>{champs=champs.filter(c=>c.id!==editingId);$('#editor').classList.remove('show');render();persist(false)};
+function persist(show=true){try{const settings={};champs.forEach(c=>settings[c.id]={tier:c.tier,color:c.color,zoom:c.zoom,y:c.y});localStorage.setItem(STORE,JSON.stringify({settings,legends}));if(show)alert('บันทึก Tier List เรียบร้อยแล้ว')}catch(e){alert('พื้นที่จัดเก็บไม่เพียงพอ ลองใช้รูปที่มีขนาดเล็กลง')}} 
+$('#saveBtn').onclick=()=>persist(true);
+$('#addLegend').onclick=()=>{const text=$('#legendText').value.trim();if(!text){alert('กรุณาเขียนความหมายของสีก่อน');return}legends.push({color:$('#legendColor').value,text});$('#legendText').value='';renderLegends();persist(false)};
+function renderLegends(){
+  const list=$('#legendList');list.innerHTML='';
+  legends.forEach((l,i)=>{
+    const d=document.createElement('div');d.className='legend-item';
+    d.innerHTML='<span class="legend-dot"></span><span class="legend-desc"></span><button class="legend-remove" title="ลบ">✕</button>';
+    d.querySelector('.legend-dot').style.setProperty('--dot',l.color);
+    d.querySelector('.legend-desc').textContent=l.text;
+    d.querySelector('.legend-remove').onclick=()=>{legends.splice(i,1);renderLegends();persist(false)};
+    list.appendChild(d);
+  });
+}
+const CHAMPIONS=["5 sec", "Aatrok", "Akari", "Ambessa", "Amumu", "Aurura", "Camille", "Cho'gath", "Darius", "DRMUNDOOO", "Fiora", "Garan", "Gnar", "Gwen", "Irelia", "Jax", "Jayce", "K'sante", "Kayle", "Kennen", "Malpie", "Maokai", "Mordekaiser", "Ms.YEE", "Nasus", "Olaf", "Ornn", "Pantheon", "Poppy", "Rek'sai", "Renekton", "Riven", "Rumble", "Ryze", "Sett", "Shen", "Singed", "Sion", "Skarner", "Swain", "Sylas", "Teemo", "Urgot", "Varus", "Vayne", "Volibear", "Warwick", "Wukong", "Yasuo", "Yone"];
+const STORE='wr-tier-maker-v2';
+function load(){
+  let saved={};legends=[];
+  try{const d=JSON.parse(localStorage.getItem(STORE)||'{}');saved=d.settings||{};legends=d.legends||[]}catch(e){}
+  champs=CHAMPIONS.map(name=>{const s=saved[name]||{};return {id:name,name:name.slice(0,24),src:'champions/'+encodeURIComponent(name)+'.webp',tier:s.tier||null,color:s.color||'#d7b56d',zoom:s.zoom||1.15,y:s.y??28}});
+  renderLegends();render();
+}
+load();
+$('#resetBtn').onclick=()=>{if(confirm('ต้องการลบรูปและ Tier List ทั้งหมดหรือไม่?')){champs.forEach(c=>{c.tier=null;c.color='#d7b56d';c.zoom=1.15;c.y=28});legends=[];localStorage.removeItem(STORE);renderLegends();render()}};
+$('#exportBtn').onclick=async()=>{
+ const W=1200,pad=28,labelW=112,rowH=132,headerH=145;const H=headerH+tiers.length*rowH+pad+(legends.length?Math.ceil(legends.length/4)*42+55:0);
+ const canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;const ctx=canvas.getContext('2d');
+ ctx.fillStyle='#17191b';ctx.fillRect(0,0,W,H);
+ ctx.fillStyle='#c4b47e';ctx.font='bold 16px sans-serif';ctx.textAlign='center';ctx.fillText('IN THE TOP LANE  ·  WILD RIFT',W/2,43);
+ ctx.fillStyle='#c94137';ctx.font='1000 48px sans-serif';ctx.fillText('TOP LANE',W/2,99);
+ const colors={'S+':'#bd5b54','S':'#cf8751','A':'#b39a4c','B':'#78a66d','C':'#5caeb0','F':'#9279a9'};
+ for(let i=0;i<tiers.length;i++){const tier=tiers[i],y=headerH+i*rowH;ctx.fillStyle='#f0eee7';ctx.fillRect(pad,y,W-pad*2,rowH-5);ctx.fillStyle=colors[tier];ctx.fillRect(pad,y,13,rowH-5);ctx.fillStyle=colors[tier];ctx.font='1000 48px sans-serif';ctx.textAlign='center';ctx.shadowColor='#ffffff';ctx.shadowBlur=1;ctx.fillText(tier,pad+labelW/2+5,y+76);ctx.shadowBlur=0;
+  const items=champs.filter(c=>c.tier===tier);let x=pad+labelW+48;
+  for(const c of items){const img=await new Promise(resolve=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>resolve(null);im.src=c.src});if(!img)continue;
+   const cy=y+62,r=39;ctx.save();ctx.beginPath();ctx.arc(x+r,cy,r,0,Math.PI*2);ctx.clip();
+   const scale=Math.max((r*2)/img.width,(r*2)/img.height)*c.zoom;const dw=img.width*scale,dh=img.height*scale;const sy=img.height*(c.y/100);ctx.drawImage(img,x+r-dw/2,cy-dh*(.5+(sy/img.height-.28)*.45),dw,dh);ctx.restore();
+   ctx.beginPath();ctx.arc(x+r,cy,r,0,Math.PI*2);ctx.strokeStyle=c.color;ctx.lineWidth=5;ctx.stroke();
+   ctx.fillStyle='#343735';ctx.font='bold 12px sans-serif';ctx.textAlign='center';ctx.fillText(c.name.slice(0,12),x+r,y+119);x+=92;
+  }
+ }
+ if(legends.length){const start=headerH+tiers.length*rowH+8;ctx.fillStyle='#202426';ctx.fillRect(pad,start,W-pad*2,Math.max(70,Math.ceil(legends.length/4)*42+35));ctx.fillStyle='#c4b47e';ctx.font='bold 15px sans-serif';ctx.textAlign='left';ctx.fillText('COLOR GUIDE',pad+18,start+24);legends.forEach((it,i)=>{const col=i%4,row=Math.floor(i/4),x=pad+22+col*280,y=start+48+row*42;ctx.beginPath();ctx.arc(x+8,y-4,7,0,Math.PI*2);ctx.fillStyle=it.color;ctx.fill();ctx.fillStyle='#e7e3d7';ctx.font='12px sans-serif';ctx.textAlign='left';ctx.fillText(it.text.slice(0,34),x+24,y)});}
+ const a=document.createElement('a');a.download='in-the-top-lane-tier-list.png';a.href=canvas.toDataURL('image/png');a.click();
+};
+</script>
+</body></html>
